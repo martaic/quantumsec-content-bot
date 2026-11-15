@@ -592,5 +592,59 @@
     "format": "Recopilatorio semanal",
     "date": "2026-11-14",
     "weekday": "Sábado"
+  },
+  {
+    "title": "FBI warns ARTEX AI hacking tool is powering global cyberattacks",
+    "summary": "El FBI advierte de que los hackers están utilizando un marco de pruebas de penetración basado en IA llamado ARTEX para automatizar los ciberataques contra organizaciones de todo el mundo, incluida una reciente brecha en la cadena de suministro de ConnectWise que comprometió los entornos de los clientes de Microsoft 365. [...]",
+    "source_name": "BleepingComputer",
+    "source_url": "https://www.bleepingcomputer.com/news/security/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks/",
+    "format": "Reel",
+    "date": "2026-11-16",
+    "weekday": "Lunes"
+  },
+  {
+    "title": "Uber confirms hackers stole drivers' license information in breach",
+    "summary": "",
+    "source_name": "Hacker News (30 puntos, 3 comentarios)",
+    "source_url": "https://techcrunch.com/2026/11/13/uber-confirms-hackers-stole-thousands-of-drivers-license-information-in-data-breach/",
+    "format": "Carrusel",
+    "date": "2026-11-17",
+    "weekday": "Martes"
+  },
+  {
+    "title": "TSMC employee data breach linked to cloud provider",
+    "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) ha confirmado que se han filtrado en Internet datos personales de sus empleados después de que un ciberdelincuente pusiera a subasta 6,9 GB de información supuestamente robada a la empresa. [...]",
+    "source_name": "BleepingComputer",
+    "source_url": "https://www.bleepingcomputer.com/news/security/tsmc-employee-data-breach-linked-to-cloud-provider/",
+    "format": "LinkedIn post",
+    "date": "2026-11-18",
+    "weekday": "Miércoles"
+  },
+  {
+    "title": "Show HN: SecureVibe – Find and trace vulnerabilities before shipping",
+    "summary": "",
+    "source_name": "Hacker News (1 puntos, 0 comentarios)",
+    "source_url": "https://securevibe-dev.vercel.app/",
+    "format": "Reel",
+    "date": "2026-11-19",
+    "weekday": "Jueves"
+  },
+  {
+    "title": "Beware the New AI-Fueled Ransomware Boom",
+    "summary": "",
+    "source_name": "Hacker News (2 puntos, 0 comentarios)",
+    "source_url": "https://www.wired.com/story/beware-the-new-ai-fueled-ransomware-boom/",
+    "format": "Carrusel",
+    "date": "2026-11-20",
+    "weekday": "Viernes"
+  },
+  {
+    "title": "Recopilatorio semanal de ciberseguridad",
+    "summary": "Repaso de lo publicado esta semana: FBI warns ARTEX AI hacking tool is powering global cyberattacks; Uber confirms hackers stole drivers' license information in breach; TSMC employee data breach linked to cloud provider; Show HN: SecureVibe – Find and trace vulnerabilities before shipping; Beware the New AI-Fueled Ransomware Boom.",
+    "source_name": "Resumen interno",
+    "source_url": "",
+    "format": "Recopilatorio semanal",
+    "date": "2026-11-21",
+    "weekday": "Sábado"
   }
 ]
