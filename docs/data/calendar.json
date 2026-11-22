@@ -646,5 +646,59 @@
     "format": "Recopilatorio semanal",
     "date": "2026-11-21",
     "weekday": "Sábado"
+  },
+  {
+    "title": "Hackers exploit GL.iNet cloud flaw to infect routers, KVM devices",
+    "summary": "GL.iNet ha confirmado que los hackers aprovecharon una vulnerabilidad en sus servicios de gestión remota en la nube para instalar malware personalizado en los rúteres y los dispositivos KVM de los clientes. Algunos de los usuarios afectados han informado de la presencia de puertas traseras y «reverse shells» que permiten el acceso remoto a los dispositivos infectados. [...]",
+    "source_name": "BleepingComputer",
+    "source_url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-glinet-cloud-flaw-to-infect-routers-kvm-devices/",
+    "format": "Reel",
+    "date": "2026-11-23",
+    "weekday": "Lunes"
+  },
+  {
+    "title": "Show HN: I built a command center to assess your personal security posture",
+    "summary": "",
+    "source_name": "Hacker News (5 puntos, 3 comentarios)",
+    "source_url": "https://installplango.com",
+    "format": "Carrusel",
+    "date": "2026-11-24",
+    "weekday": "Martes"
+  },
+  {
+    "title": "Cleverbridge warns hackers stole credit card numbers, CVVs in data breach",
+    "summary": "La plataforma de comercio electrónico Cleverbridge advierte de que los piratas informáticos han accedido a sus sistemas y han robado los datos de las tarjetas de pago de los clientes, incluidos los números de las tarjetas de crédito y los códigos de seguridad CVV. [...]",
+    "source_name": "BleepingComputer",
+    "source_url": "https://www.bleepingcomputer.com/news/security/cleverbridge-warns-hackers-stole-credit-card-numbers-cvvs-in-data-breach/",
+    "format": "LinkedIn post",
+    "date": "2026-11-25",
+    "weekday": "Miércoles"
+  },
+  {
+    "title": "Show HN: Cordium – FOSS sandbox platform on Kubernetes to eliminate credentials",
+    "summary": "",
+    "source_name": "Hacker News (1 puntos, 0 comentarios)",
+    "source_url": "https://github.com/octelium/cordium",
+    "format": "Reel",
+    "date": "2026-11-26",
+    "weekday": "Jueves"
+  },
+  {
+    "title": "OpenRouter Drops 3 Providers After Researchers Catch Months of Prompt Theft at AI Hosting Firms",
+    "summary": "Los atacantes robaron datos del interior de tres proveedores de inferencia de IA durante meses, y ninguno de los tres se enteró hasta que los investigadores se lo comunicaron, afirmó esta semana la empresa de ciberseguridad industrial Dragos. Algunas de las solicitudes robadas estaban marcadas como «Cero retención de datos», la configuración que se supone que...",
+    "source_name": "The Hacker News",
+    "source_url": "https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html",
+    "format": "Carrusel",
+    "date": "2026-11-27",
+    "weekday": "Viernes"
+  },
+  {
+    "title": "Recopilatorio semanal de ciberseguridad",
+    "summary": "Repaso de lo publicado esta semana: Hackers exploit GL.iNet cloud flaw to infect routers, KVM devices; Show HN: I built a command center to assess your personal security posture; Cleverbridge warns hackers stole credit card numbers, CVVs in data breach; Show HN: Cordium – FOSS sandbox platform on Kubernetes to eliminate credentials; OpenRouter Drops 3 Providers After Researchers Catch Months of Prompt Theft at AI Hosting Firms.",
+    "source_name": "Resumen interno",
+    "source_url": "",
+    "format": "Recopilatorio semanal",
+    "date": "2026-11-28",
+    "weekday": "Sábado"
   }
 ]
