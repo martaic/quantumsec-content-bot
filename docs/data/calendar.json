@@ -700,5 +700,59 @@
     "format": "Recopilatorio semanal",
     "date": "2026-11-28",
     "weekday": "Sábado"
+  },
+  {
+    "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+    "summary": "New Balance Japón ha anunciado que ha sufrido una filtración de datos por parte de un tercero que ha expuesto 3,74 millones de registros de clientes de su tienda en línea. [...]",
+    "source_name": "BleepingComputer",
+    "source_url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+    "format": "Reel",
+    "date": "2026-11-30",
+    "weekday": "Lunes"
+  },
+  {
+    "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+    "summary": "Webz.io ha lanzado cinco API de autoservicio para la dark web con el fin de ayudar a los equipos de seguridad a descubrir cuentas vulneradas, cookies de sesión robadas, claves API expuestas y conversaciones clandestinas sobre sus organizaciones. Las API incluyen 5 $ en créditos mensuales gratuitos y precios de pago por uso. [...]",
+    "source_name": "BleepingComputer",
+    "source_url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+    "format": "Carrusel",
+    "date": "2026-12-01",
+    "weekday": "Martes"
+  },
+  {
+    "title": "Show HN: Appstore for your AI (that also checks for malware)",
+    "summary": "",
+    "source_name": "Hacker News (2 puntos, 3 comentarios)",
+    "source_url": "https://calyban.com/",
+    "format": "LinkedIn post",
+    "date": "2026-12-02",
+    "weekday": "Miércoles"
+  },
+  {
+    "title": "Jagex creators of RuneScape MMO suffer data breach",
+    "summary": "",
+    "source_name": "Hacker News (3 puntos, 1 comentarios)",
+    "source_url": "https://secure.runescape.com/m=news/november-28th-downtime?oldschool=1",
+    "format": "Reel",
+    "date": "2026-12-03",
+    "weekday": "Jueves"
+  },
+  {
+    "title": "College Board confirms data breach after unauthorized password changes",
+    "summary": "El College Board ha confirmado que sufrió una filtración de datos después de que los estudiantes informaran de cambios inesperados en sus contraseñas el Día de Acción de Gracias. La organización ha declarado que los ciberdelincuentes accedieron a sus sistemas de registro de cuentas y de solicitud de ayudas económicas. [...]",
+    "source_name": "BleepingComputer",
+    "source_url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+    "format": "Carrusel",
+    "date": "2026-12-04",
+    "weekday": "Viernes"
+  },
+  {
+    "title": "Recopilatorio semanal de ciberseguridad",
+    "summary": "Repaso de lo publicado esta semana: New Balance Japan suffers breach exposing 3.7 million customer records; Webz.io launches self-service dark web APIs with free monthly credits; Show HN: Appstore for your AI (that also checks for malware); Jagex creators of RuneScape MMO suffer data breach; College Board confirms data breach after unauthorized password changes.",
+    "source_name": "Resumen interno",
+    "source_url": "",
+    "format": "Recopilatorio semanal",
+    "date": "2026-12-05",
+    "weekday": "Sábado"
   }
 ]
