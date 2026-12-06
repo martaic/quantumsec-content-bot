@@ -754,5 +754,59 @@
     "format": "Recopilatorio semanal",
     "date": "2026-12-05",
     "weekday": "Sábado"
+  },
+  {
+    "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+    "summary": "Un «honeypot» de código abierto llamado ArtexPot da la vuelta a la tortilla en el marco de pentesting de ARTEX AI al explotar una vulnerabilidad de la plataforma para «contraatacar» y comprometer el entorno del atacante. [...]",
+    "source_name": "BleepingComputer",
+    "source_url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+    "format": "Reel",
+    "date": "2026-12-07",
+    "weekday": "Lunes"
+  },
+  {
+    "title": "Liberty Mutual investigates data breach after hackers email customers",
+    "summary": "Liberty Mutual está investigando una filtración de datos en la que está implicado un proveedor externo después de que un nuevo grupo de extorsión de datos conocido como Redwire empezara a enviar correos electrónicos a los clientes afirmando haber robado y filtrado su información personal. [...]",
+    "source_name": "BleepingComputer",
+    "source_url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+    "format": "Carrusel",
+    "date": "2026-12-08",
+    "weekday": "Martes"
+  },
+  {
+    "title": "Show HN: Revere – early warnings from silent security fixes in NPM packages",
+    "summary": "",
+    "source_name": "Hacker News (1 puntos, 0 comentarios)",
+    "source_url": "https://revereintel.com/",
+    "format": "LinkedIn post",
+    "date": "2026-12-09",
+    "weekday": "Miércoles"
+  },
+  {
+    "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+    "summary": "Principal Financial Group sufrió una brecha de seguridad que llevó a la empresa a desconectar todos sus sistemas, lo que provocó interrupciones del servicio para los clientes durante los últimos días. [...]",
+    "source_name": "BleepingComputer",
+    "source_url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+    "format": "Reel",
+    "date": "2026-12-10",
+    "weekday": "Jueves"
+  },
+  {
+    "title": "FBI urges automated defenses against AI-powered cyberattacks",
+    "summary": "El FBI advierte de que los «hackers» están utilizando la inteligencia artificial para automatizar los ciberataques contra organismos gubernamentales y organizaciones del sector privado de todo el mundo, e insta a los encargados de la defensa a automatizar la respuesta a los incidentes para contrarrestar la rapidez de estos ataques. [...]",
+    "source_name": "BleepingComputer",
+    "source_url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+    "format": "Carrusel",
+    "date": "2026-12-11",
+    "weekday": "Viernes"
+  },
+  {
+    "title": "Recopilatorio semanal de ciberseguridad",
+    "summary": "Repaso de lo publicado esta semana: ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers; Liberty Mutual investigates data breach after hackers email customers; Show HN: Revere – early warnings from silent security fixes in NPM packages; Principal Financial Group hit by cyberattack, takes systems offline; FBI urges automated defenses against AI-powered cyberattacks.",
+    "source_name": "Resumen interno",
+    "source_url": "",
+    "format": "Recopilatorio semanal",
+    "date": "2026-12-12",
+    "weekday": "Sábado"
   }
 ]
