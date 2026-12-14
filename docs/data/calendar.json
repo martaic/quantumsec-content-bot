@@ -808,5 +808,59 @@
     "format": "Recopilatorio semanal",
     "date": "2026-12-12",
     "weekday": "Sábado"
+  },
+  {
+    "title": "The Psychological Toll of Cyber Incident Response",
+    "summary": "",
+    "source_name": "Hacker News (2 puntos, 0 comentarios)",
+    "source_url": "https://www.first.org/blog/20260813-Mind_Over_Malware",
+    "format": "Reel",
+    "date": "2026-12-21",
+    "weekday": "Lunes"
+  },
+  {
+    "title": "Hostelworld is leaking booking data",
+    "summary": "",
+    "source_name": "Hacker News (1 puntos, 1 comentarios)",
+    "source_url": "https://www.reddit.com/r/solotravel/comments/1yjwt5a/possible_data_breach_from_hostelworld/",
+    "format": "Carrusel",
+    "date": "2026-12-22",
+    "weekday": "Martes"
+  },
+  {
+    "title": "StormBamboo Exploits a Disaster in Nepal for Targeted Spear Phishing",
+    "summary": "",
+    "source_name": "Hacker News (2 puntos, 0 comentarios)",
+    "source_url": "https://www.volexity.com/blog/2026/12/10/stormbamboo-exploits-a-disaster-in-nepal-for-targeted-spear-phishing/",
+    "format": "LinkedIn post",
+    "date": "2026-12-23",
+    "weekday": "Miércoles"
+  },
+  {
+    "title": "Samsung Electronics Major Data Breach: Hackers Leak 10GB of Internal Documents",
+    "summary": "",
+    "source_name": "Hacker News (5 puntos, 0 comentarios)",
+    "source_url": "https://www.ibtimes.sg/samsung-electronics-hit-by-major-data-breach-hackers-leak-10gb-internal-documents-97445",
+    "format": "Reel",
+    "date": "2026-12-24",
+    "weekday": "Jueves"
+  },
+  {
+    "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+    "summary": "Se ha observado que un actor de amenazas vinculado a China utiliza cebos relacionados con las inundaciones de agosto de 2026 en Nepal y el Tíbet para atacar a organizaciones tibetanas con el objetivo de instalar el implante Sliver. Las campañas de «spear-phishing» dirigidas se han atribuido a un grupo de ciberespionaje que",
+    "source_name": "The Hacker News",
+    "source_url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+    "format": "Carrusel",
+    "date": "2026-12-25",
+    "weekday": "Viernes"
+  },
+  {
+    "title": "Recopilatorio semanal de ciberseguridad",
+    "summary": "Repaso de lo publicado esta semana: The Psychological Toll of Cyber Incident Response; Hostelworld is leaking booking data; StormBamboo Exploits a Disaster in Nepal for Targeted Spear Phishing; Samsung Electronics Major Data Breach: Hackers Leak 10GB of Internal Documents; China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200.",
+    "source_name": "Resumen interno",
+    "source_url": "",
+    "format": "Recopilatorio semanal",
+    "date": "2026-12-26",
+    "weekday": "Sábado"
   }
 ]
